@@ -26,7 +26,7 @@
 #include <nuttx/irq.h>
 #include <nuttx/arch.h>
 #include <common/arm_internal.h>
-#include <armv7-m/nvic.h>
+#include <arm_m/nvic.h>
 #include <fcntl.h>
 #include <sys/ioctl.h>
 #include <assert.h>
